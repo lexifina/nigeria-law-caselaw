@@ -1,0 +1,11 @@
+{
+  "path": "nigeria/national/caselaw",
+  "name": "Nigeria: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "ng/national/caselaw",
+  "coverage": "3,956 decisions of the Supreme Court of Nigeria, the High Court of the Federal Capital Territory and the National Industrial Court of Nigeria as the courts publish them, one file and one commit each, dated the day of delivery",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

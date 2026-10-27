@@ -1,0 +1,5 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of Nigeria, taken from the courts' own websites: the Supreme Court of Nigeria (https://supremecourt.gov.ng), the High Court of the Federal Capital Territory, Abuja (https://www.fcthighcourt.gov.ng) and the National Industrial Court of Nigeria (https://nicn.gov.ng, read from Internet Archive copies of its former judgment pages, each named under `archived_copy`). Each file and commit names its page under `url`/`Source:` and, where there is one, the PDF under `pdf`/`Document:`. The courts publish the decisions for anyone to read free of charge and state no reuse licence for them.
+
+Lexifina publishes the decisions unchanged, for free, non-commercial public access, with the source named, and leaves out protected matters (see README). Read the original for anything that matters. Anyone affected by a decision here, or a court, can ask for it to be removed by opening an issue.
