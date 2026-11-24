@@ -8,10 +8,10 @@ Text is the typed text the Supreme Court's register returns, or the PDF's own te
 
 Left out: protected matters (children, family and matrimonial causes, sexual offences, mental health, asylum), listed without text in the builder's records only; page scans not yet read by OCR or held by its checks; the Court of Appeal's 17 judgments listed at courtofappeal.gov.ng, which are Google Drive files that refuse download. NigeriaLII and commercial law reports are not used.
 
-Currently: 4,178 decisions from 1961-04-06 to 2026-11-24 (70.0% of the 5,972 decisions these courts list); 26 scans wait for OCR; 363 held back as protected.
+Currently: 4,204 decisions from 1961-04-06 to 2026-11-24 (70.1% of the 5,998 decisions these courts list); 27 scans wait for OCR; 363 held back as protected.
 
 | Court | Decisions here |
 |---|---:|
 | Supreme Court of Nigeria | 437 |
 | National Industrial Court of Nigeria | 1,283 |
-| High Court of the Federal Capital Territory, Abuja | 2,458 |
+| High Court of the Federal Capital Territory, Abuja | 2,484 |
