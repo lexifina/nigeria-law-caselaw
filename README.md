@@ -1,4 +1,4 @@
-# Nigeria: Supreme Court judgments (private)
+# Nigeria: Supreme Court judgments
 
 Judgments of the Supreme Court of Nigeria as a git history: one file per judgment, `supreme-court/<year>/<suit-no>-<case-id>.md`, one commit per judgment dated noon Africa/Lagos on the day it was delivered.
 
